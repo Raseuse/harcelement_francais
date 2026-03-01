@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Non au harcèlement scolaire | Information & prévention</title>
+  <!-- Google Fonts et Font Awesome pour le style -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #f4f6fc;
+      color: #1e2b3a;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      letter-spacing: -0.5px;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      color: #0b2b40;
+      border-left: 8px solid #e63946;
+      padding-left: 1rem;
+      margin: 2rem 0 1.5rem 0;
+    }
+
+    h3 {
+      font-size: 1.6rem;
+      color: #1d3557;
+      margin-top: 1rem;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* header */
+    .hero {
+      background: linear-gradient(135deg, #1d3557 0%, #2a4d6e 100%);
+      color: white;
+      padding: 3rem 0;
+      text-align: center;
+      border-bottom: 8px solid #e63946;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 750px;
+      margin: 1rem auto 0;
+      opacity: 0.9;
+    }
+
+    .hero i {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+      color: #ffcdb2;
+    }
+
+    /* sections */
+    .section {
+      background: white;
+      border-radius: 32px 32px 32px 32px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+      padding: 2.5rem;
+      margin: 3rem 0;
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+
+    .card {
+      flex: 1 1 280px;
+      background: #f9faff;
+      border-radius: 24px;
+      padding: 2rem 1.5rem;
+      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      border: 1px solid #e0e7f0;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 25px -5px rgba(0, 30, 60, 0.15);
+      border-color: #a8c0d0;
+    }
+
+    .card i {
+      font-size: 3rem;
+      color: #e63946;
+      margin-bottom: 1rem;
+    }
+
+    .card h3 {
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    .card p {
+      text-align: left;
+      color: #2c3e50;
+    }
+
+    .card img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+      border: 3px solid #e63946;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* image spécifique forme physique (illustration) */
+    .img-physical {
+      background: #caf0f8;
+      padding: 1rem;
+      border-radius: 50%;
+    }
+
+    .media-block {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      margin: 2.5rem 0;
+    }
+
+    .media-text {
+      flex: 1 1 300px;
+    }
+
+    .media-video {
+      flex: 1 1 400px;
+      text-align: center;
+    }
+
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 */
+      height: 0;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 18px 30px -8px rgba(0,40,80,0.3);
+      background: #000;
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .prevention-highlight {
+      background: #e9f0fa;
+      border-radius: 28px;
+      padding: 2rem;
+      margin-top: 2.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #e63946;
+      color: white;
+      font-weight: 600;
+      padding: 0.9rem 2.2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      letter-spacing: 0.3px;
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+      margin-top: 1rem;
+      box-shadow: 0 6px 14px rgba(230, 57, 70, 0.35);
+    }
+
+    .btn:hover {
+      background-color: #b71c2c;
+      transform: scale(1.02);
+      box-shadow: 0 10px 18px rgba(190, 30, 45, 0.4);
+    }
+
+    .btn i {
+      margin-right: 8px;
+    }
+
+    footer {
+      background: #0b2b40;
+      color: #e0e7f0;
+      padding: 3rem 0 2rem;
+      margin-top: 4rem;
+      text-align: center;
+      border-top: 6px solid #e63946;
+    }
+
+    footer a {
+      color: #f9c74f;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .numero-vert {
+      background: #1e4a6d;
+      color: white;
+      font-size: 1.8rem;
+      font-weight: 700;
+      padding: 1rem 2rem;
+      border-radius: 60px;
+      display: inline-block;
+      margin: 1rem 0;
+    }
+
+    .img-emoji {
+      font-size: 3.5rem;
+      line-height: 1;
+    }
+
+    /* Responsive */
+    @media (max-width: 700px) {
+      h1 { font-size: 2rem; }
+      h2 { font-size: 1.8rem; }
+      .hero i { font-size: 3rem; }
+      .card { flex: 1 1 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <i class="fas fa-shield-alt"></i>
+    <h1>Harcèlement scolaire · Agir ensemble</h1>
+    <p>Comprendre, reconnaître, réagir. L'information est la première arme contre la violence.</p>
+  </div>
+</header>
+
+<main class="container">
+  <!-- Introduction : la problématique -->
+  <section class="section">
+    <h2>La problématique : un fléau silencieux</h2>
+    <div class="media-block">
+      <div class="media-text">
+        <p style="font-size: 1.2rem; font-weight: 600; color: #1d3557;">1 élève sur 10 est victime de harcèlement scolaire en France. Les conséquences peuvent être dévastatrices : décrochage, dépression, perte d'estime de soi. Pourtant, personne ne devrait subir cela en silence.</p>
+        <p>Le harcèlement scolaire se définit par une violence répétée, physique ou verbale, entre un ou plusieurs élèves et une victime qui ne peut pas se défendre. Il s'appuie sur un déséquilibre de pouvoir. Grâce à l'information et à la prévention, nous pouvons briser ce cycle. Découvrez ci-dessous les différentes formes qu'il peut prendre, car les reconnaître c'est déjà pouvoir les combattre.</p>
+        <a href="#" class="btn"><i class="fas fa-phone-alt"></i> Numéro d'aide 3018</a>
+      </div>
+      <div class="media-video">
+        <!-- image symbolique forte (remplace une video un instant) mais on place une image d'illustration de prévention -->
+        <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Enfants à l'école solidaires" style="max-width:100%; border-radius: 28px; box-shadow: 0 16px 28px rgba(0,0,0,0.1);">
+        <p style="margin-top: 0.8rem; font-style: italic; color: #4a5b6e;">Ensemble, changeons les regards.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Les différentes formes de harcèlement (cartes + images) -->
+  <section class="section">
+    <h2>Les différentes formes de harcèlement</h2>
+    <div class="card-container">
+      
+      <!-- Carte 1 : Mots méchants / verbal -->
+      <div class="card">
+        <i class="fas fa-comment-dots"></i>
+        <!-- image illustrative (icône + émoticône ? mais on veut une vraie image) utilisation d'un emoji ou image libre -->
+        <img src="mots.jpg" alt="Dessin moquerie" style="width: 100px; height: auto; border-radius: 16px;">
+        <h3>Mots qui blessent</h3>
+        <p><strong>Insultes, moqueries, surnoms humiliants, menaces.</strong> C'est la forme la plus fréquente. Elle vise à rabaisser, isoler. Les mots répétés finissent par détruire la confiance. Ces violences ont lieu souvent en classe, dans la cour, mais aussi par messagerie.</p>
+      </div>
+      
+      <!-- Carte 2 : Violence physique -->
+      <div class="card">
+        <i class="fas fa-fist-raised"></i>
+        <img src="violence.jpg" alt="stop violence physique" style="width: 100px; border-radius: 16px;">
+        <h3>Violence physique</h3>
+        <p><strong>Coups, bousculades, croche-pieds, destruction d’affaires personnelles.</strong> La violence physique est visible mais souvent cachée aux adultes. Elle peut commencer par des gestes soi-disant “pour rire” puis s’intensifier. Elle laisse des traces et un sentiment d'insécurité permanent.</p>
+      </div>
+      
+      <!-- Carte 3 : Cyberharcèlement (réseaux sociaux) -->
+      <div class="card">
+        <i class="fas fa-laptop"></i>
+        <img src="cyber.jpg" alt="cyberharcèlement" style="width: 100px; border-radius: 16px;">
+        <h3>Cyberharcèlement</h3>
+        <p><strong>Messages insultants, diffusion de rumeurs, photos/vidéos humiliantes sur les réseaux sociaux (Snapchat, TikTok, Instagram…).</strong> Le harceleur peut se cacher derrière un compte anonyme. La violence ne s’arrête jamais, elle entre dans la sphère privée et peut toucher des milliers de témoins. 24h/24, les victimes se sentent piégées.</p>
+      </div>
+    </div>
+
+    <!-- Message d'info complémentaire -->
+    <div style="margin-top: 2.2rem; background: #d0e2f2; padding: 1.5rem; border-radius: 40px; text-align: center;">
+      <p style="font-size: 1.2rem;"><i class="fas fa-exclamation-triangle" style="color:#c92a2a;"></i> Ces trois formes sont souvent combinées. Le cyberharcèlement est fréquemment le prolongement des violences verbales ou physiques subies à l'école.</p>
+    </div>
+  </section>
+
+  <!-- Section prévention et ressources visuelles -->
+  <section class="prevention-highlight">
+    <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: center;">
+      <div style="flex:1; min-width: 250px;">
+        <h2 style="border-left-color: #0f4c5c; margin-top: 0;">Prévention : tous concernés</h2>
+        <p style="font-size: 1.1rem;">Le harcèlement n'est pas une fatalité. Les programmes de prévention en milieu scolaire, les ambassadeurs « Non au harcèlement » et la formation des adultes permettent de réduire ces violences. </p>
+        <p> <i class="fas fa-heart" style="color:#e63946;"></i> <strong>Ambassadeurs élèves</strong> : des jeunes formés pour repérer et aider leurs pairs. <br>
+           <i class="fas fa-chalkboard-teacher"></i> <strong>Équipes éducatives</strong> : des protocoles d'intervention existent (méthode Pikas, etc.).</p>
+      </div>
+      <div style="flex:0 0 200px; text-align: center;">
+        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-1.2.1&auto=format&fit=crop&w=750&q=80" alt="élèves souriants" style="width:100%; border-radius: 24px; box-shadow: 0 12px 20px rgba(0,0,0,0.1);">
+        <p style="margin-top:0.5rem;">👫 Une école bienveillante, c'est possible</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Infographie simple sur les formes (bonus visuel) -->
+  <section class="section">
+    <h2>Les visages du harcèlement</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-around;">
+      <div style="text-align: center; flex:1 1 150px;"><span class="img-emoji">🗣️</span><br>Insultes / moqueries</div>
+      <div style="text-align: center; flex:1 1 150px;"><span class="img-emoji">👊</span><br>Violences physiques</div>
+      <div style="text-align: center; flex:1 1 150px;"><span class="img-emoji">📱</span><br>Réseaux sociaux</div>
+      <div style="text-align: center; flex:1 1 150px;"><span class="img-emoji">📸</span><br>Photos / vidéos volées</div>
+      <div style="text-align: center; flex:1 1 150px;"><span class="img-emoji">🔇</span><br>Mise à l'écart</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <i class="fas fa-hand-holding-heart" style="font-size: 3rem; color: #f9c74f; margin-bottom: 1rem;"></i>
+    <p style="font-size: 1.3rem; font-weight: 600;">Personne ne devrait subir le harcèlement. Informer, c'est protéger.</p>
+    <div class="numero-vert">
+      <i class="fas fa-phone"></i> 3018 <span style="font-size: 1.2rem; display: block;">Numéro vert gratuit, anonyme et confidentiel</span>
+    </div>
+    <p>Site d'information et de prévention sur le harcèlement scolaire | <a href="#">mentions légales</a> | © 2025 - Tous droits réservés</p>
+    <p>Les images utilisées sont libres de droits (Pixabay, Unsplash) ou à but illustratif.</p>
+  </div>
+</footer>
+
+<!-- Petit script pour l'accessibilité ou le confort (rien de particulier) -->
+<script>
+  // Un simple script pour rendre le bouton "numéro d'aide" cliquable en douceur
+  document.querySelectorAll('.btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      if(btn.getAttribute('href') === '#') {
+        e.preventDefault();
+        alert('📞 Vous pouvez appeler le 3018 (gratuit) ou vous rendre sur le site nonauharcelement.education.gouv.fr');
+      }
+    });
+  });
+</script>
+</body>
+</html>
